@@ -1,6 +1,6 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-05 08:13:05 CST
-扫描钱包: 2421 | 信号数: 31 | 噪音过滤: 147
+运行时间(北京): 2026-12-05 09:17:14 CST
+扫描钱包: 2421 | 信号数: 25 | 噪音过滤: 154
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
@@ -16,160 +16,124 @@
 （无）
 
 ## 观察候选
-### ADA OPEN_SHORT
-- swing=64.62 bucket=WATCH horizon=7天
-- AI分=64.62 综合=64.62 conf=0.65
-- state=COOLDOWN_REPEAT / 第53轮 / 持续3589.9小时 / 冷却剩余184.0分 / 金额变化0.08x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 07:17:03 CST
-- flow: 2h=$561,229 6h=$781,361 24h=$1,151,364 72h=$2,476,135 168h=$3,965,869
-- wallets=20 delta=$358,626 max_single=$123,741 quality=0.537 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=64.62 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### LINK OPEN_SHORT
-- swing=63.49 bucket=WATCH horizon=7天
-- AI分=63.49 综合=63.49 conf=0.63
-- state=ACTIVE_REPEAT / 第192轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.03x
+### LTC OPEN_SHORT
+- swing=64.39 bucket=WATCH horizon=7天
+- AI分=64.39 综合=64.39 conf=0.64
+- state=COOLDOWN_REPEAT / 第119轮 / 持续3590.9小时 / 冷却剩余175.8分 / 金额变化0.09x
 - 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$574,081 6h=$694,527 24h=$1,365,324 72h=$3,375,986 168h=$7,623,216
-- wallets=19 delta=$479,156 max_single=$211,753 quality=0.508 groups=money_printer,smart_money
+- flow: 2h=$753,185 6h=$753,185 24h=$1,330,368 72h=$3,207,540 168h=$4,968,082
+- wallets=16 delta=$423,943 max_single=$226,809 quality=0.457 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=63.49 bucket=WATCH
+- AI评分理由: swing=64.39 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
-### LIT OPEN_SHORT
-- swing=62.8 bucket=WATCH horizon=7天
-- AI分=62.8 综合=62.8 conf=0.63
-- state=ACTIVE_REPEAT / 第751轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.04x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$2,100,844 6h=$2,293,919 24h=$3,503,036 72h=$11,459,623 168h=$23,983,360
-- wallets=29 delta=$2,100,844 max_single=$645,340 quality=0.512 groups=money_printer,smart_money
+### ETHFI OPEN_SHORT
+- swing=62.94 bucket=WATCH horizon=7天
+- AI分=62.94 综合=62.94 conf=0.63
+- state=ACTIVE_REPEAT / 第26轮 / 持续3590.9小时 / 冷却剩余0分 / 金额变化0.36x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 09:17:14 CST
+- flow: 2h=$787,584 6h=$880,667 24h=$982,062 72h=$1,943,325 168h=$2,862,939
+- wallets=24 delta=$787,584 max_single=$453,403 quality=0.569 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=62.8 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### BTC OPEN_SHORT
-- swing=62.78 bucket=WATCH horizon=7天
-- AI分=62.78 综合=62.78 conf=0.63
-- state=COOLDOWN_REPEAT / 第1754轮 / 持续3589.9小时 / 冷却剩余59.8分 / 金额变化0.15x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 05:12:53 CST
-- flow: 2h=$165,489,129 6h=$353,119,342 24h=$896,086,171 72h=$2,121,188,444 168h=$3,585,137,522
-- wallets=102 delta=$114,354,772 max_single=$34,210,594 quality=0.53 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=62.78 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### BNB OPEN_SHORT
-- swing=61.64 bucket=WATCH horizon=7天
-- AI分=61.64 综合=61.64 conf=0.62
-- state=ACTIVE_REPEAT / 第297轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.15x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$1,387,361 6h=$2,244,734 24h=$3,917,344 72h=$5,760,687 168h=$11,289,891
-- wallets=32 delta=$1,387,361 max_single=$542,291 quality=0.562 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=61.64 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### kPEPE OPEN_SHORT
-- swing=60.68 bucket=WATCH horizon=7天
-- AI分=60.68 综合=60.68 conf=0.61
-- state=ACTIVE_REPEAT / 第388轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.1x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$551,844 6h=$793,720 24h=$1,357,129 72h=$6,109,283 168h=$12,266,302
-- wallets=17 delta=$551,844 max_single=$289,663 quality=0.604 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=60.68 bucket=WATCH
+- AI评分理由: swing=62.94 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 ### SOL OPEN_SHORT
-- swing=60.17 bucket=WATCH horizon=7天
-- AI分=60.17 综合=60.17 conf=0.6
-- state=COOLDOWN_REPEAT / 第1772轮 / 持续3589.9小时 / 冷却剩余120.1分 / 金额变化0.09x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 06:13:13 CST
-- flow: 2h=$14,333,216 6h=$26,157,469 24h=$52,102,641 72h=$188,793,643 168h=$249,587,329
-- wallets=47 delta=$13,015,604 max_single=$6,426,978 quality=0.549 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=60.17 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### HBAR OPEN_SHORT
 - swing=60.03 bucket=WATCH horizon=7天
 - AI分=60.03 综合=60.03 conf=0.6
-- state=ACTIVE_REPEAT / 第13轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.21x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$219,907 6h=$349,715 24h=$522,493 72h=$1,154,622 168h=$1,532,461
-- wallets=21 delta=$219,907 max_single=$94,980 quality=0.517 groups=money_printer,smart_money
+- state=COOLDOWN_REPEAT / 第1773轮 / 持续3590.9小时 / 冷却剩余56.0分 / 金额变化0.03x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 06:13:13 CST
+- flow: 2h=$17,615,314 6h=$26,987,275 24h=$56,702,350 72h=$192,493,526 168h=$254,187,039
+- wallets=30 delta=$4,599,710 max_single=$2,398,929 quality=0.519 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
 - AI评分理由: swing=60.03 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
-### DOGE OPEN_SHORT
-- swing=59.28 bucket=WATCH horizon=3天
-- AI分=59.28 综合=59.28 conf=0.59
-- state=ACTIVE_REPEAT / 第403轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.19x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$1,870,600 6h=$1,987,590 24h=$2,956,609 72h=$7,278,636 168h=$11,226,646
-- wallets=14 delta=$1,870,600 max_single=$1,205,818 quality=0.531 groups=money_printer,smart_money
+### XRP OPEN_SHORT
+- swing=59.29 bucket=WATCH horizon=3天
+- AI分=59.29 综合=59.29 conf=0.59
+- state=ACTIVE_REPEAT / 第1245轮 / 持续3590.9小时 / 冷却剩余0分 / 金额变化0.02x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 09:17:14 CST
+- flow: 2h=$3,390,435 6h=$6,354,561 24h=$13,764,167 72h=$29,472,488 168h=$44,619,755
+- wallets=25 delta=$746,391 max_single=$184,880 quality=0.474 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=59.28 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### LTC OPEN_SHORT
-- swing=57.95 bucket=WATCH horizon=3天
-- AI分=57.95 综合=57.95 conf=0.58
-- state=ACTIVE_REPEAT / 第118轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.07x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$329,242 6h=$452,882 24h=$906,425 72h=$2,783,596 168h=$4,640,045
-- wallets=17 delta=$329,242 max_single=$159,464 quality=0.519 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=57.95 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### WLD OPEN_SHORT
-- swing=52.92 bucket=WATCH horizon=3天
-- AI分=52.92 综合=52.92 conf=0.53
-- state=ACTIVE_REPEAT / 第411轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.03x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$374,841 6h=$438,024 24h=$988,607 72h=$2,054,925 168h=$4,157,897
-- wallets=20 delta=$374,841 max_single=$141,296 quality=0.566 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=52.92 bucket=WATCH
+- AI评分理由: swing=59.29 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 ### AAVE OPEN_SHORT
-- swing=52.17 bucket=WATCH horizon=3天
-- AI分=52.17 综合=52.17 conf=0.52
-- state=ACTIVE_REPEAT / 第202轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.01x
+- swing=57.58 bucket=WATCH horizon=3天
+- AI分=57.58 综合=57.58 conf=0.58
+- state=COOLDOWN_REPEAT / 第203轮 / 持续3590.9小时 / 冷却剩余175.8分 / 金额变化0.03x
 - 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$4,173,425 6h=$4,320,995 24h=$4,910,033 72h=$7,881,071 168h=$11,702,515
-- wallets=27 delta=$431,943 max_single=$154,043 quality=0.555 groups=money_printer,smart_money
+- flow: 2h=$1,297,127 6h=$5,038,609 24h=$5,775,216 72h=$8,704,571 168h=$12,567,698
+- wallets=32 delta=$865,183 max_single=$188,158 quality=0.55 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=52.17 bucket=WATCH
+- AI评分理由: swing=57.58 bucket=WATCH
+- 风险: ['AI 未参与，仅规则判断']
+- 失效条件: 资金流反转或跌破关键位
+### BNB OPEN_SHORT
+- swing=56.82 bucket=WATCH horizon=3天
+- AI分=56.82 综合=56.82 conf=0.57
+- state=COOLDOWN_REPEAT / 第298轮 / 持续3590.9小时 / 冷却剩余175.8分 / 金额变化0.11x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
+- flow: 2h=$2,429,990 6h=$2,562,586 24h=$4,959,973 72h=$6,763,494 168h=$12,005,106
+- wallets=27 delta=$1,042,629 max_single=$415,264 quality=0.607 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
+- AI理由: AI 不可用，使用规则回退评分
+- AI评分理由: swing=56.82 bucket=WATCH
+- 风险: ['AI 未参与，仅规则判断']
+- 失效条件: 资金流反转或跌破关键位
+### ALGO OPEN_LONG
+- swing=53.52 bucket=WATCH horizon=3天
+- AI分=53.52 综合=53.52 conf=0.54
+- state=ACTIVE_REPEAT / 第7轮 / 持续3590.9小时 / 冷却剩余0分 / 金额变化0.44x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 09:17:14 CST
+- flow: 2h=$357,165 6h=$423,526 24h=$774,758 72h=$1,755,228 168h=$2,696,843
+- wallets=20 delta=$257,057 max_single=$150,408 quality=0.55 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
+- AI理由: AI 不可用，使用规则回退评分
+- AI评分理由: swing=53.52 bucket=WATCH
+- 风险: ['AI 未参与，仅规则判断']
+- 失效条件: 资金流反转或跌破关键位
+### RESOLV OPEN_SHORT
+- swing=53.24 bucket=WATCH horizon=3天
+- AI分=53.24 综合=53.24 conf=0.53
+- state=ACTIVE_REPEAT / 第2轮 / 持续1830.0小时 / 冷却剩余0分 / 金额变化1.34x
+- 首次出现(北京): 2026-09-20 03:16:04 CST | 上次提醒: 2026-12-05 09:17:14 CST
+- flow: 2h=$306,724 6h=$334,100 24h=$343,559 72h=$458,690 168h=$698,456
+- wallets=19 delta=$306,724 max_single=$159,495 quality=0.587 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
+- AI理由: AI 不可用，使用规则回退评分
+- AI评分理由: swing=53.24 bucket=WATCH
+- 风险: ['AI 未参与，仅规则判断']
+- 失效条件: 资金流反转或跌破关键位
+### ADA OPEN_SHORT
+- swing=52.24 bucket=WATCH horizon=3天
+- AI分=52.24 综合=52.24 conf=0.52
+- state=COOLDOWN_REPEAT / 第54轮 / 持续3590.9小时 / 冷却剩余119.8分 / 金额变化0.05x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 07:17:03 CST
+- flow: 2h=$599,114 6h=$801,717 24h=$1,391,853 72h=$2,562,125 168h=$4,206,358
+- wallets=13 delta=$240,489 max_single=$191,706 quality=0.507 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
+- AI理由: AI 不可用，使用规则回退评分
+- AI评分理由: swing=52.24 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 ### TAO OPEN_SHORT
-- swing=50.95 bucket=WATCH horizon=3天
-- AI分=50.95 综合=50.95 conf=0.51
-- state=ACTIVE_REPEAT / 第181轮 / 持续3589.9小时 / 冷却剩余0分 / 金额变化0.05x
+- swing=50.86 bucket=WATCH horizon=3天
+- AI分=50.86 综合=50.86 conf=0.51
+- state=COOLDOWN_REPEAT / 第182轮 / 持续3590.9小时 / 冷却剩余175.8分 / 金额变化0.03x
 - 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-05 08:13:05 CST
-- flow: 2h=$413,211 6h=$625,471 24h=$746,230 72h=$1,830,025 168h=$4,158,218
-- wallets=21 delta=$395,924 max_single=$178,098 quality=0.562 groups=money_printer,smart_money
+- flow: 2h=$613,254 6h=$812,017 24h=$963,560 72h=$2,047,355 168h=$4,315,024
+- wallets=13 delta=$217,329 max_single=$98,658 quality=0.517 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=50.95 bucket=WATCH
+- AI评分理由: swing=50.86 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
