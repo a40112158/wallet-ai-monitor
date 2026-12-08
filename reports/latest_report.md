@@ -1,13 +1,13 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-08 12:15:04 CST
-扫描钱包: 2421 | 信号数: 8 | 噪音过滤: 170
+运行时间(北京): 2026-12-08 13:15:02 CST
+扫描钱包: 2421 | 信号数: 8 | 噪音过滤: 167
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
 - 启用: True / 评分启用: True
 - 调用: 0 缓存命中: 0 错误: 0
-- 输入信号数: 7 | fallback: True
-- 预算(北京 2026-12-08): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 7 次)
+- 输入信号数: 8 | fallback: True
+- 预算(北京 2026-12-08): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 8 次)
 
 ## 开多强候选
 （无）
@@ -16,16 +16,28 @@
 （无）
 
 ## 观察候选
+### BNB OPEN_LONG
+- swing=64.71 bucket=WATCH horizon=7天
+- AI分=64.71 综合=64.71 conf=0.65
+- state=ACTIVE_REPEAT / 第272轮 / 持续3581.0小时 / 冷却剩余0分 / 金额变化0.03x
+- 首次出现(北京): 2026-07-12 08:12:47 CST | 上次提醒: 2026-12-08 13:15:02 CST
+- flow: 2h=$578,528 6h=$610,183 24h=$1,321,774 72h=$4,343,991 168h=$13,507,625
+- wallets=13 delta=$578,528 max_single=$552,551 quality=0.472 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
+- AI理由: AI 不可用，使用规则回退评分
+- AI评分理由: swing=64.71 bucket=WATCH
+- 风险: ['AI 未参与，仅规则判断']
+- 失效条件: 资金流反转或跌破关键位
 ### STRK OPEN_SHORT
-- swing=58.04 bucket=WATCH horizon=3天
-- AI分=58.04 综合=58.04 conf=0.58
-- state=ACTIVE_REPEAT / 第98轮 / 持续3665.9小时 / 冷却剩余0分 / 金额变化0.05x
+- swing=57.74 bucket=WATCH horizon=3天
+- AI分=57.74 综合=57.74 conf=0.58
+- state=COOLDOWN_REPEAT / 第99轮 / 持续3666.9小时 / 冷却剩余180.0分 / 金额变化0.06x
 - 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-08 12:15:04 CST
-- flow: 2h=$558,168 6h=$785,568 24h=$3,119,249 72h=$11,704,712 168h=$20,851,508
-- wallets=16 delta=$221,693 max_single=$98,743 quality=0.511 groups=money_printer,smart_money
+- flow: 2h=$522,875 6h=$1,086,750 24h=$3,420,430 72h=$12,005,893 168h=$21,152,689
+- wallets=17 delta=$301,181 max_single=$86,965 quality=0.558 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=58.04 bucket=WATCH
+- AI评分理由: swing=57.74 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
