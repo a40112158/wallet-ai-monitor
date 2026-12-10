@@ -1,5 +1,5 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-10 07:14:09 CST
+运行时间(北京): 2026-12-10 08:12:31 CST
 扫描钱包: 2421 | 信号数: 9 | 噪音过滤: 167
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
@@ -16,28 +16,28 @@
 （无）
 
 ## 观察候选
-### VVV OPEN_SHORT
-- swing=57.28 bucket=WATCH horizon=3天
-- AI分=57.28 综合=57.28 conf=0.57
-- state=ACTIVE_REPEAT / 第274轮 / 持续3708.9小时 / 冷却剩余0分 / 金额变化0.05x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-10 07:14:09 CST
-- flow: 2h=$367,391 6h=$1,044,902 24h=$2,213,714 72h=$5,192,096 168h=$13,710,320
-- wallets=12 delta=$298,711 max_single=$104,237 quality=0.531 groups=money_printer,smart_money
+### XMR OPEN_SHORT
+- swing=58.68 bucket=WATCH horizon=3天
+- AI分=58.68 综合=58.68 conf=0.59
+- state=COOLDOWN_REPEAT / 第591轮 / 持续3709.9小时 / 冷却剩余2.5分 / 金额变化0.01x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-10 04:15:02 CST
+- flow: 2h=$218,121 6h=$617,699 24h=$2,535,707 72h=$9,304,430 168h=$25,944,635
+- wallets=13 delta=$218,121 max_single=$181,809 quality=0.518 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=57.28 bucket=WATCH
+- AI评分理由: swing=58.68 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
-### PUMP OPEN_SHORT
-- swing=55.8 bucket=WATCH horizon=3天
-- AI分=55.8 综合=55.8 conf=0.56
-- state=ACTIVE_REPEAT / 第1127轮 / 持续3708.9小时 / 冷却剩余0分 / 金额变化0.02x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-10 07:14:09 CST
-- flow: 2h=$449,369 6h=$604,281 24h=$3,625,964 72h=$8,056,190 168h=$25,883,794
-- wallets=15 delta=$276,501 max_single=$131,798 quality=0.505 groups=money_printer,smart_money
+### AAVE OPEN_SHORT
+- swing=50.81 bucket=WATCH horizon=3天
+- AI分=50.81 综合=50.81 conf=0.51
+- state=ACTIVE_REPEAT / 第206轮 / 持续3709.9小时 / 冷却剩余0分 / 金额变化0.01x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-10 08:12:31 CST
+- flow: 2h=$210,138 6h=$328,727 24h=$1,006,406 72h=$3,611,815 168h=$13,344,797
+- wallets=11 delta=$210,138 max_single=$151,867 quality=0.546 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=55.8 bucket=WATCH
+- AI评分理由: swing=50.81 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
