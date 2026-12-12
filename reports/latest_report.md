@@ -1,6 +1,6 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-12 18:14:02 CST
-扫描钱包: 2421 | 信号数: 5 | 噪音过滤: 173
+运行时间(北京): 2026-12-12 19:11:59 CST
+扫描钱包: 2421 | 信号数: 6 | 噪音过滤: 172
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
@@ -17,15 +17,15 @@
 
 ## 观察候选
 ### ZEC OPEN_LONG
-- swing=61.54 bucket=WATCH horizon=7天
-- AI分=61.54 综合=61.54 conf=0.62
-- state=COOLDOWN_REPEAT / 第1665轮 / 持续3765.1小时 / 冷却剩余60.2分 / 金额变化0.01x
+- swing=64.94 bucket=WATCH horizon=7天
+- AI分=64.94 综合=64.94 conf=0.65
+- state=COOLDOWN_REPEAT / 第1666轮 / 持续3766.0小时 / 冷却剩余2.3分 / 金额变化0.01x
 - 首次出现(北京): 2026-07-08 21:10:43 CST | 上次提醒: 2026-12-12 15:14:15 CST
-- flow: 2h=$3,855,099 6h=$6,520,672 24h=$22,231,414 72h=$78,474,648 168h=$188,738,181
-- wallets=16 delta=$324,599 max_single=$109,421 quality=0.509 groups=money_printer,smart_money
+- flow: 2h=$681,659 6h=$5,953,084 24h=$22,588,474 72h=$78,831,708 168h=$187,550,611
+- wallets=14 delta=$357,060 max_single=$187,100 quality=0.527 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=61.54 bucket=WATCH
+- AI评分理由: swing=64.94 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
