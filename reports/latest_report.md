@@ -1,13 +1,13 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-17 20:15:03 CST
+运行时间(北京): 2026-12-17 21:12:39 CST
 扫描钱包: 2421 | 信号数: 10 | 噪音过滤: 167
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
 - 启用: True / 评分启用: True
 - 调用: 0 缓存命中: 0 错误: 0
-- 输入信号数: 9 | fallback: True
-- 预算(北京 2026-12-17): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 9 次)
+- 输入信号数: 8 | fallback: True
+- 预算(北京 2026-12-17): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 8 次)
 
 ## 开多强候选
 （无）
@@ -16,28 +16,28 @@
 （无）
 
 ## 观察候选
-### PUMP OPEN_LONG
-- swing=64.9 bucket=WATCH horizon=7天
-- AI分=64.9 综合=64.9 conf=0.65
-- state=ACTIVE_REPEAT / 第1089轮 / 持续3887.1小时 / 冷却剩余0分 / 金额变化0.03x
-- 首次出现(北京): 2026-07-08 21:10:43 CST | 上次提醒: 2026-12-17 20:15:03 CST
-- flow: 2h=$278,582 6h=$1,345,097 24h=$2,801,266 72h=$7,551,907 168h=$13,391,305
-- wallets=20 delta=$254,307 max_single=$104,818 quality=0.514 groups=money_printer,smart_money
+### ZEC OPEN_LONG
+- swing=61.49 bucket=WATCH horizon=7天
+- AI分=61.49 综合=61.49 conf=0.61
+- state=ACTIVE_REPEAT / 第1713轮 / 持续3888.0小时 / 冷却剩余0分 / 金额变化0.01x
+- 首次出现(北京): 2026-07-08 21:10:43 CST | 上次提醒: 2026-12-17 21:12:39 CST
+- flow: 2h=$1,141,319 6h=$5,056,820 24h=$14,444,806 72h=$48,988,265 168h=$121,518,271
+- wallets=14 delta=$397,814 max_single=$145,228 quality=0.5 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=64.9 bucket=WATCH
+- AI评分理由: swing=61.49 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
-### XRP OPEN_SHORT
-- swing=64.14 bucket=WATCH horizon=7天
-- AI分=64.14 综合=64.14 conf=0.64
-- state=COOLDOWN_REPEAT / 第1326轮 / 持续3889.9小时 / 冷却剩余119.0分 / 金额变化0.01x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-17 18:14:03 CST
-- flow: 2h=$1,408,048 6h=$4,125,107 24h=$7,576,287 72h=$18,288,528 168h=$34,522,375
-- wallets=10 delta=$401,422 max_single=$165,480 quality=0.578 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
+### FARTCOIN OPEN_SHORT
+- swing=58.46 bucket=WATCH horizon=3天
+- AI分=58.46 综合=58.46 conf=0.58
+- state=ACTIVE_REPEAT / 第180轮 / 持续3890.9小时 / 冷却剩余0分 / 金额变化0.02x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-17 21:12:39 CST
+- flow: 2h=$253,204 6h=$297,291 24h=$967,232 72h=$3,117,565 168h=$4,012,105
+- wallets=17 delta=$209,585 max_single=$124,142 quality=0.446 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=64.14 bucket=WATCH
+- AI评分理由: swing=58.46 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
