@@ -1,13 +1,13 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-18 11:14:50 CST
-扫描钱包: 2421 | 信号数: 9 | 噪音过滤: 168
+运行时间(北京): 2026-12-18 12:14:43 CST
+扫描钱包: 2421 | 信号数: 6 | 噪音过滤: 172
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
 - 启用: True / 评分启用: True
 - 调用: 0 缓存命中: 0 错误: 0
-- 输入信号数: 8 | fallback: True
-- 预算(北京 2026-12-18): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 8 次)
+- 输入信号数: 5 | fallback: True
+- 预算(北京 2026-12-18): 已用调用 50 估算点数 20000 | 预算封顶: True (被拦 5 次)
 
 ## 开多强候选
 （无）
@@ -17,27 +17,15 @@
 
 ## 观察候选
 ### XMR OPEN_SHORT
-- swing=64.79 bucket=WATCH horizon=7天
-- AI分=64.79 综合=64.79 conf=0.65
-- state=ACTIVE_REPEAT / 第634轮 / 持续3904.9小时 / 冷却剩余0分 / 金额变化0.02x
+- swing=60.97 bucket=WATCH horizon=7天
+- AI分=60.97 综合=60.97 conf=0.61
+- state=COOLDOWN_REPEAT / 第635轮 / 持续3905.9小时 / 冷却剩余180.1分 / 金额变化0.01x
 - 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-18 11:14:50 CST
-- flow: 2h=$396,617 6h=$953,010 24h=$3,900,643 72h=$8,764,609 168h=$24,909,869
-- wallets=16 delta=$396,617 max_single=$158,759 quality=0.468 groups=money_printer,smart_money
+- flow: 2h=$645,277 6h=$876,417 24h=$4,149,304 72h=$8,648,595 168h=$25,158,530
+- wallets=16 delta=$248,660 max_single=$155,630 quality=0.475 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=64.79 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### kFLOKI OPEN_LONG
-- swing=62.2 bucket=WATCH horizon=7天
-- AI分=62.2 综合=62.2 conf=0.62
-- state=ACTIVE_REPEAT / 第2轮 / 持续23.0小时 / 冷却剩余0分 / 金额变化0.68x
-- 首次出现(北京): 2026-12-17 12:13:55 CST | 上次提醒: 2026-12-18 11:14:50 CST
-- flow: 2h=$316,557 6h=$317,192 24h=$847,169 72h=$1,015,754 168h=$1,074,619
-- wallets=12 delta=$285,699 max_single=$84,528 quality=0.449 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=62.2 bucket=WATCH
+- AI评分理由: swing=60.97 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
