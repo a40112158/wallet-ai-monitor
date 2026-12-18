@@ -1,13 +1,13 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-19 01:14:40 CST
-扫描钱包: 2421 | 信号数: 10 | 噪音过滤: 159
+运行时间(北京): 2026-12-19 02:12:43 CST
+扫描钱包: 2421 | 信号数: 9 | 噪音过滤: 163
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
 - 启用: True / 评分启用: True
-- 调用: 7 缓存命中: 0 错误: 7
-- 输入信号数: 7 | fallback: True
-- 预算(北京 2026-12-19): 已用调用 15 估算点数 6000 | 预算封顶: False (被拦 0 次)
+- 调用: 8 缓存命中: 0 错误: 8
+- 输入信号数: 8 | fallback: True
+- 预算(北京 2026-12-19): 已用调用 23 估算点数 9200 | 预算封顶: False (被拦 0 次)
 
 ## 开多强候选
 （无）
@@ -16,28 +16,28 @@
 （无）
 
 ## 观察候选
-### STRK OPEN_LONG
-- swing=63.27 bucket=WATCH horizon=7天
-- AI分=63.27 综合=63.27 conf=0.63
-- state=ACTIVE_REPEAT / 第114轮 / 持续2182.0小时 / 冷却剩余0分 / 金额变化0.1x
-- 首次出现(北京): 2026-09-19 03:15:51 CST | 上次提醒: 2026-12-19 01:14:39 CST
-- flow: 2h=$484,920 6h=$484,920 24h=$869,432 72h=$2,879,791 168h=$5,724,340
-- wallets=12 delta=$343,763 max_single=$304,010 quality=0.469 groups=money_printer,smart_money
+### PUMP OPEN_LONG
+- swing=64.88 bucket=WATCH horizon=7天
+- AI分=64.88 综合=64.88 conf=0.65
+- state=COOLDOWN_REPEAT / 第1093轮 / 持续3917.0小时 / 冷却剩余61.1分 / 金额变化0.04x
+- 首次出现(北京): 2026-07-08 21:10:43 CST | 上次提醒: 2026-12-18 23:13:47 CST
+- flow: 2h=$456,873 6h=$1,038,912 24h=$2,268,470 72h=$6,778,185 168h=$14,103,517
+- wallets=15 delta=$343,525 max_single=$103,843 quality=0.531 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=63.27 bucket=WATCH
+- AI评分理由: swing=64.88 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
-### LIT OPEN_SHORT
-- swing=57.83 bucket=WATCH horizon=3天
-- AI分=57.83 综合=57.83 conf=0.58
-- state=ACTIVE_REPEAT / 第776轮 / 持续3918.9小时 / 冷却剩余0分 / 金额变化0.01x
-- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-19 01:14:39 CST
-- flow: 2h=$776,280 6h=$824,614 24h=$1,356,675 72h=$5,143,886 168h=$9,260,371
-- wallets=12 delta=$255,609 max_single=$99,012 quality=0.539 groups=money_printer,smart_money
+### DOGE OPEN_SHORT
+- swing=52.08 bucket=WATCH horizon=3天
+- AI分=52.08 综合=52.08 conf=0.52
+- state=COOLDOWN_REPEAT / 第429轮 / 持续3919.9小时 / 冷却剩余61.1分 / 金额变化0.02x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-18 23:13:47 CST
+- flow: 2h=$329,512 6h=$755,394 24h=$1,390,583 72h=$3,153,638 168h=$11,077,479
+- wallets=14 delta=$220,505 max_single=$194,148 quality=0.505 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=57.83 bucket=WATCH
+- AI评分理由: swing=52.08 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
