@@ -1,6 +1,6 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-23 08:12:41 CST
-扫描钱包: 2421 | 信号数: 14 | 噪音过滤: 161
+运行时间(北京): 2026-12-23 09:14:40 CST
+扫描钱包: 2421 | 信号数: 13 | 噪音过滤: 162
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
@@ -16,28 +16,16 @@
 （无）
 
 ## 观察候选
-### STRK OPEN_LONG
-- swing=59.47 bucket=WATCH horizon=3天
-- AI分=59.47 综合=59.47 conf=0.59
-- state=ACTIVE_REPEAT / 第116轮 / 持续2284.9小时 / 冷却剩余0分 / 金额变化0.09x
-- 首次出现(北京): 2026-09-19 03:15:51 CST | 上次提醒: 2026-12-23 08:12:41 CST
-- flow: 2h=$304,852 6h=$304,852 24h=$1,001,556 72h=$1,774,256 168h=$4,492,382
-- wallets=14 delta=$304,852 max_single=$114,233 quality=0.508 groups=money_printer,smart_money
+### LIT OPEN_SHORT
+- swing=59.29 bucket=WATCH horizon=3天
+- AI分=59.29 综合=59.29 conf=0.59
+- state=ACTIVE_REPEAT / 第782轮 / 持续4022.9小时 / 冷却剩余0分 / 金额变化0.01x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-23 09:14:40 CST
+- flow: 2h=$311,110 6h=$3,273,951 24h=$4,713,045 72h=$6,369,284 168h=$13,414,197
+- wallets=24 delta=$311,110 max_single=$94,823 quality=0.545 groups=money_printer,smart_money
 - AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=59.47 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### LIT OPEN_LONG
-- swing=58.44 bucket=WATCH horizon=3天
-- AI分=58.44 综合=58.44 conf=0.58
-- state=ACTIVE_REPEAT / 第827轮 / 持续4019.0小时 / 冷却剩余0分 / 金额变化0.08x
-- 首次出现(北京): 2026-07-08 21:10:43 CST | 上次提醒: 2026-12-23 08:12:41 CST
-- flow: 2h=$346,170 6h=$346,170 24h=$881,090 72h=$2,901,255 168h=$11,551,032
-- wallets=10 delta=$346,170 max_single=$241,152 quality=0.519 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=58.44 bucket=WATCH
+- AI评分理由: swing=59.29 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
