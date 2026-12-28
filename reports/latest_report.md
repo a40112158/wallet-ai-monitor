@@ -1,6 +1,6 @@
 # 巨鲸中长期信号报告
-运行时间(北京): 2026-12-28 10:14:40 CST
-扫描钱包: 2421 | 信号数: 10 | 噪音过滤: 163
+运行时间(北京): 2026-12-28 11:11:59 CST
+扫描钱包: 2421 | 信号数: 8 | 噪音过滤: 159
 扫描成功: 2421 | 失败: 0 | 成功率: 100.00%
 
 ## AI 状态
@@ -16,28 +16,16 @@
 （无）
 
 ## 观察候选
-### ONDO OPEN_LONG
-- swing=63.45 bucket=WATCH horizon=7天
-- AI分=63.45 综合=63.45 conf=0.63
-- state=ACTIVE_REPEAT / 第182轮 / 持续3948.0小时 / 冷却剩余0分 / 金额变化0.05x
-- 首次出现(北京): 2026-07-16 22:14:43 CST | 上次提醒: 2026-12-28 10:14:40 CST
-- flow: 2h=$282,522 6h=$511,111 24h=$789,985 72h=$1,401,492 168h=$9,014,074
-- wallets=20 delta=$208,076 max_single=$130,176 quality=0.477 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
+### HYPE OPEN_SHORT
+- swing=57.83 bucket=WATCH horizon=3天
+- AI分=57.83 综合=57.83 conf=0.58
+- state=ACTIVE_REPEAT / 第2031轮 / 持续4144.8小时 / 冷却剩余0分 / 金额变化0.0x
+- 首次出现(北京): 2026-07-08 18:21:04 CST | 上次提醒: 2026-12-28 11:11:59 CST
+- flow: 2h=$305,449 6h=$1,695,273 24h=$13,999,014 72h=$30,494,051 168h=$147,703,983
+- wallets=18 delta=$305,449 max_single=$156,206 quality=0.488 groups=money_printer,smart_money
+- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=72h
 - AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=63.45 bucket=WATCH
-- 风险: ['AI 未参与，仅规则判断']
-- 失效条件: 资金流反转或跌破关键位
-### XMR OPEN_LONG
-- swing=62.58 bucket=WATCH horizon=7天
-- AI分=62.58 综合=62.58 conf=0.63
-- state=ACTIVE_REPEAT / 第712轮 / 持续4054.0小时 / 冷却剩余0分 / 金额变化0.06x
-- 首次出现(北京): 2026-07-12 12:14:30 CST | 上次提醒: 2026-12-28 10:14:40 CST
-- flow: 2h=$669,855 6h=$791,024 24h=$2,281,944 72h=$8,984,877 168h=$17,000,516
-- wallets=16 delta=$233,135 max_single=$82,622 quality=0.495 groups=money_printer,smart_money
-- AI动作=WATCH 建议杠杆=3x 保证金=5% 止盈=30% 止损=15% 最大持仓=168h
-- AI理由: AI 不可用，使用规则回退评分
-- AI评分理由: swing=62.58 bucket=WATCH
+- AI评分理由: swing=57.83 bucket=WATCH
 - 风险: ['AI 未参与，仅规则判断']
 - 失效条件: 资金流反转或跌破关键位
 
